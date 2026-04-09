@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CompanyReviews - Discover the Best Companies to Work For</title>
+    <link rel="stylesheet" href="/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">CompanyReviews</div>
+            <div class="nav-search">
+                <input type="text" placeholder="Search companies...">
+                <button>Search</button>
+            </div>
+            <div class="nav-links">
+                <a href="#" class="btn-login">Login</a>
+                <a href="#" class="btn-signup">Signup</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Discover the Best Companies to Work For</h1>
+            <p>Read reviews, ratings and insights from employees</p>
+            <div class="hero-search">
+                <input type="text" placeholder="Search by company name, industry, or location...">
+                <button>Find Companies</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="filter-section">
+                <h3>Filters</h3>
+                
+                <div class="filter-group">
+                    <h4>Industry</h4>
+                    <label><input type="checkbox"> IT Services</label>
+                    <label><input type="checkbox"> Financial Services</label>
+                    <label><input type="checkbox"> Healthcare</label>
+                    <label><input type="checkbox"> E-commerce</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4>Location</h4>
+                    <label><input type="checkbox"> New York</label>
+                    <label><input type="checkbox"> San Francisco</label>
+                    <label><input type="checkbox"> London</label>
+                    <label><input type="checkbox"> Remote</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4>Company Type</h4>
+                    <label><input type="checkbox"> Public</label>
+                    <label><input type="checkbox"> Private</label>
+                    <label><input type="checkbox"> Startup</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4>Experience Level</h4>
+                    <label><input type="checkbox"> Entry Level</label>
+                    <label><input type="checkbox"> Mid Level</label>
+                    <label><input type="checkbox"> Senior Level</label>
+                </div>
+            </div>
+
+            <div class="sidebar-widget">
+                <h3>Top Rated Companies</h3>
+                <ul class="widget-list">
+                    <li><a href="#">Google <span>⭐ 4.8</span></a></li>
+                    <li><a href="#">Microsoft <span>⭐ 4.7</span></a></li>
+                    <li><a href="#">Apple <span>⭐ 4.6</span></a></li>
+                    <li><a href="#">Amazon <span>⭐ 4.5</span></a></li>
+                </ul>
+            </div>
+
+            <div class="sidebar-widget">
+                <h3>Popular Industries</h3>
+                <ul class="widget-list">
+                    <li><a href="#">Information Technology</a></li>
+                    <li><a href="#">Banking & Finance</a></li>
+                    <li><a href="#">Healthcare & Life Sciences</a></li>
+                    <li><a href="#">Retail & E-commerce</a></li>
+                </ul>
+            </div>
+        </aside>
+
+        <!-- Company Listing -->
+        <section class="company-listing">
+            <div class="listing-header">
+                <h2>8,432 Companies Found</h2>
+                <div class="sort-by">
+                    <label>Sort by:</label>
+                    <select>
+                        <option>Popularity</option>
+                        <option>Rating: High to Low</option>
+                        <option>Most Reviews</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="company-grid">
+                <!-- Card 1 -->
+                <div class="company-card">
+                    <div class="card-header">
+                        <img src="https://picsum.photos/seed/tech1/60/60" alt="TechCorp Logo" class="company-logo" referrerPolicy="no-referrer">
+                        <div class="company-title">
+                            <h3>TechCorp Global</h3>
+                            <div class="rating">⭐ 4.5 <span>(12.4k Reviews)</span></div>
+                        </div>
+                    </div>
+                    <div class="company-meta">
+                        <span class="meta-item">🏢 IT Services</span>
+                        <span class="meta-item">📍 San Francisco, CA</span>
+                    </div>
+                    <p class="company-desc">Leading provider of cloud computing solutions and enterprise software with a focus on innovation and employee growth.</p>
+                    <button class="btn-view">View Details</button>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="company-card">
+                    <div class="card-header">
+                        <img src="https://picsum.photos/seed/finance/60/60" alt="FinServe Logo" class="company-logo" referrerPolicy="no-referrer">
+                        <div class="company-title">
+                            <h3>FinServe Partners</h3>
+                            <div class="rating">⭐ 4.2 <span>(8.1k Reviews)</span></div>
+                        </div>
+                    </div>
+                    <div class="company-meta">
+                        <span class="meta-item">🏢 Financial Services</span>
+                        <span class="meta-item">📍 New York, NY</span>
+                    </div>
+                    <p class="company-desc">Global investment banking and financial services firm dedicated to helping clients achieve their financial goals.</p>
+                    <button class="btn-view">View Details</button>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="company-card">
+                    <div class="card-header">
+                        <img src="https://picsum.photos/seed/health/60/60" alt="HealthPlus Logo" class="company-logo" referrerPolicy="no-referrer">
+                        <div class="company-title">
+                            <h3>HealthPlus Care</h3>
+                            <div class="rating">⭐ 4.6 <span>(5.2k Reviews)</span></div>
+                        </div>
+                    </div>
+                    <div class="company-meta">
+                        <span class="meta-item">🏢 Healthcare</span>
+                        <span class="meta-item">📍 Boston, MA</span>
+                    </div>
+                    <p class="company-desc">Innovative healthcare provider focused on patient-centric care and advanced medical research facilities.</p>
+                    <button class="btn-view">View Details</button>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="company-card">
+                    <div class="card-header">
+                        <img src="https://picsum.photos/seed/retail/60/60" alt="ShopWorld Logo" class="company-logo" referrerPolicy="no-referrer">
+                        <div class="company-title">
+                            <h3>ShopWorld Inc.</h3>
+                            <div class="rating">⭐ 3.9 <span>(24.5k Reviews)</span></div>
+                        </div>
+                    </div>
+                    <div class="company-meta">
+                        <span class="meta-item">🏢 E-commerce</span>
+                        <span class="meta-item">📍 Seattle, WA</span>
+                    </div>
+                    <p class="company-desc">One of the world's largest online retailers, offering a vast selection of products and fast delivery services.</p>
+                    <button class="btn-view">View Details</button>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="company-card">
+                    <div class="card-header">
+                        <img src="https://picsum.photos/seed/auto/60/60" alt="AutoDrive Logo" class="company-logo" referrerPolicy="no-referrer">
+                        <div class="company-title">
+                            <h3>AutoDrive Motors</h3>
+                            <div class="rating">⭐ 4.1 <span>(3.8k Reviews)</span></div>
+                        </div>
+                    </div>
+                    <div class="company-meta">
+                        <span class="meta-item">🏢 Automotive</span>
+                        <span class="meta-item">📍 Detroit, MI</span>
+                    </div>
+                    <p class="company-desc">Pioneering electric vehicle manufacturer committed to sustainable transportation and cutting-edge technology.</p>
+                    <button class="btn-view">View Details</button>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="company-card">
+                    <div class="card-header">
+                        <img src="https://picsum.photos/seed/media/60/60" alt="MediaStream Logo" class="company-logo" referrerPolicy="no-referrer">
+                        <div class="company-title">
+                            <h3>MediaStream</h3>
+                            <div class="rating">⭐ 4.4 <span>(9.6k Reviews)</span></div>
+                        </div>
+                    </div>
+                    <div class="company-meta">
+                        <span class="meta-item">🏢 Entertainment</span>
+                        <span class="meta-item">📍 Los Angeles, CA</span>
+                    </div>
+                    <p class="company-desc">Leading streaming entertainment service with millions of paid memberships in over 190 countries.</p>
+                    <button class="btn-view">View Details</button>
+                </div>
+
+                <!-- Card 7 -->
+                <div class="company-card">
+                    <div class="card-header">
+                        <img src="https://picsum.photos/seed/edu/60/60" alt="EduTech Logo" class="company-logo" referrerPolicy="no-referrer">
+                        <div class="company-title">
+                            <h3>EduTech Solutions</h3>
+                            <div class="rating">⭐ 4.7 <span>(2.1k Reviews)</span></div>
+                        </div>
+                    </div>
+                    <div class="company-meta">
+                        <span class="meta-item">🏢 Education</span>
+                        <span class="meta-item">📍 Austin, TX</span>
+                    </div>
+                    <p class="company-desc">Transforming online learning with interactive courses and professional certification programs for all ages.</p>
+                    <button class="btn-view">View Details</button>
+                </div>
+
+                <!-- Card 8 -->
+                <div class="company-card">
+                    <div class="card-header">
+                        <img src="https://picsum.photos/seed/food/60/60" alt="FreshFoods Logo" class="company-logo" referrerPolicy="no-referrer">
+                        <div class="company-title">
+                            <h3>FreshFoods Co.</h3>
+                            <div class="rating">⭐ 4.0 <span>(6.4k Reviews)</span></div>
+                        </div>
+                    </div>
+                    <div class="company-meta">
+                        <span class="meta-item">🏢 Food & Beverage</span>
+                        <span class="meta-item">📍 Chicago, IL</span>
+                    </div>
+                    <p class="company-desc">National grocery chain dedicated to providing fresh, organic, and locally sourced food products to communities.</p>
+                    <button class="btn-view">View Details</button>
+                </div>
+            </div>
+            
+            <div class="pagination">
+                <button class="page-btn active">1</button>
+                <button class="page-btn">2</button>
+                <button class="page-btn">3</button>
+                <span class="page-dots">...</span>
+                <button class="page-btn">10</button>
+                <button class="page-btn next">Next &raquo;</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h2>CompanyReviews</h2>
+                <p>Empowering job seekers with transparent company insights and reviews.</p>
+            </div>
+            <div class="footer-links">
+                <div class="link-column">
+                    <h3>Company</h3>
+                    <a href="#">About Us</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Contact</a>
+                </div>
+                <div class="link-column">
+                    <h3>Legal</h3>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+                <div class="link-column">
+                    <h3>Employers</h3>
+                    <a href="#">Claim your profile</a>
+                    <a href="#">Post a Job</a>
+                    <a href="#">Employer Login</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 CompanyReviews. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
+
